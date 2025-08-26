@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - include:
+      file: changelog-001-create-card-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: changelog-002-create-transaction-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: changelog-003-shedlock.yaml
+      relativeToChangelogFile: true
